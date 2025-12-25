@@ -1,0 +1,19 @@
+{
+  "name": "the little ninja dog",
+  "symbol": "akamaroo",
+  "description": "Akamaro is the grandson of the Shibuya Ninja Dog. On the way to the moon, his rocket broke down, leaving him stranded in Cryptland",
+  "image": "https://raw.githubusercontent.com/wbsn99999/akamaroo/eb4c0ff4f1fc382a47dadeaea443e6ab005b52e4/akamaroo.png",
+  "extensions": {
+    "twitter": "https://x.com/akamaroo119095",
+    "website": "https://akamaroo.fans"
+  },
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/wbsn99999/akamaroo/eb4c0ff4f1fc382a47dadeaea443e6ab005b52e4/akamaroo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "fungible"
+  }
+}
